@@ -14,7 +14,7 @@ import (
 	"github.com/btcsuite/btcd/address/v2/base58"
 	"github.com/stretchr/testify/require"
 
-	bbs "github.com/trustbloc/bbs-signature-go/bbs12381g2pub"
+	bbs "github.com/perher/bbs-signature-go/bbs12381g2pub"
 )
 
 func TestGenerateKeyPair(t *testing.T) {

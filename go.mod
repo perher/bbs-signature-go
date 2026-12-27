@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: Apache-2.0
 
-module github.com/trustbloc/bbs-signature-go
+module github.com/perher/bbs-signature-go
 
 go 1.26.10
 

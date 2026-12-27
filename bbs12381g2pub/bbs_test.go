@@ -13,7 +13,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/trustbloc/bbs-signature-go/bbs12381g2pub"
+	"github.com/perher/bbs-signature-go/bbs12381g2pub"
 )
 
 //nolint:lll

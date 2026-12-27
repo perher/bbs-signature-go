@@ -11,7 +11,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	bbs "github.com/trustbloc/bbs-signature-go/bbs12381g2pub"
+	bbs "github.com/perher/bbs-signature-go/bbs12381g2pub"
 )
 
 func TestParseSignature(t *testing.T) {
